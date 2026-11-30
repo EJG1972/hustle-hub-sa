@@ -248,7 +248,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 32p
 
 <div class="product-card"><img src="fragrance-le-labo-another-13-v2.jpg" alt="Another 13 by Le Labo" loading="lazy"/><div class="product-info"><div class="badge badge-gold">New Arrival</div><div class="product-name">Another 13</div><div class="product-sub">Le Labo · Eau de Parfum · 100ml</div><div class="product-footer"><span class="product-price">R450</span><button class="add-btn" onclick="addToCart('Another 13 — Le Labo 100ml','R450','fragrance-le-labo-another-13-v2.jpg')">+ Add to Order</button></div></div></div>
 
-<div class="product-card"><img src="fragrance-lv-ombre-nomade-v2.jpg" alt="Ombre Nomade by Louis Vuitton" loading="lazy"/><div class="product-info"><div class="badge badge-gold">New Arrival</div><div class="product-name">Ombre Nomade</div><div class="product-sub">Louis Vuitton · Eau de Parfum · 100ml</div><div class="product-footer"><span class="product-price">R450</span><button class="add-btn" onclick="addToCart('Ombre Nomade — Louis Vuitton 100ml','R450','fragrance-lv-ombre-nomade-v2.jpg')">+ Add to Order</button></div></div></div>
+<div class="product-card sold-out"><img src="fragrance-lv-ombre-nomade-v2.jpg" alt="Ombre Nomade by Louis Vuitton" loading="lazy"/><div class="product-info"><div class="badge badge-sold">Out of Stock</div><div class="product-name">Ombre Nomade</div><div class="product-sub">Louis Vuitton · Eau de Parfum · 100ml</div><div class="product-footer"><span class="product-price">R450</span><button class="sold-btn" disabled>Out of Stock</button></div></div></div>
 
 <div class="product-card"><img src="fragrance-lv-afternoon-swim.jpg" alt="Afternoon Swim by Louis Vuitton" loading="lazy"/><div class="product-info"><div class="badge badge-gold">New Arrival</div><div class="product-name">Afternoon Swim</div><div class="product-sub">Louis Vuitton · Eau de Parfum · 100ml</div><div class="product-footer"><span class="product-price">R450</span><button class="add-btn" onclick="addToCart('Afternoon Swim — Louis Vuitton','R450','fragrance-lv-afternoon-swim.jpg')">+ Add to Order</button></div></div></div>
 
@@ -529,7 +529,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()
 document.querySelectorAll('.product-card').forEach(function(card){var img=card.querySelector('img');if(!img)return;card.style.cursor='pointer';card.addEventListener('click',function(e){if(e.target.closest('.add-btn'))return;var name=(card.querySelector('.product-name')||{}).textContent||'';var price=(card.querySelector('.product-price')||{}).textContent||'';var sub=(card.querySelector('.product-sub')||{}).textContent||'';openModal(name,price,img.src,sub);});});
 </script>
 <script src="stock.js?v=6"></script>
-<script src="search-data.js?v=69"></script>
+<script src="search-data.js?v=70"></script>
 <script src="search-widget.js?v=7"></script>
 <script src="cart-persist.js?v=2"></script>
 </body>

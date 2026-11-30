@@ -1103,28 +1103,28 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 32p
     <p class="section-count">7 fragrances — R470 each</p>
     <div class="product-grid">
 
-      <div class="product-card">
+      <div class="product-card sold-out">
         <img src="dubai-unisex-xerjoff-soprano.jpg" alt="Xerjoff Soprano"/>
         <div class="product-info">
-          <div class="badge badge-gold">Available</div>
+          <div class="badge badge-sold">Out of Stock</div>
           <div class="product-name">Xerjoff Soprano</div>
           <div class="product-sub">Xerjoff · Eau de Parfum · 100ml · Unisex</div>
           <div class="product-footer">
             <span class="product-price">R470</span>
-            <button class="add-btn" onclick="addToCart('Xerjoff Soprano — EDP 100ml','R470','dubai-unisex-xerjoff-soprano.jpg')">+ Add to Order</button>
+            <button class="sold-btn" disabled>Out of Stock</button>
           </div>
         </div>
       </div>
 
-      <div class="product-card">
+      <div class="product-card sold-out">
         <img src="dubai-unisex-xerjoff-opera.jpg" alt="Xerjoff Opera"/>
         <div class="product-info">
-          <div class="badge badge-gold">Available</div>
+          <div class="badge badge-sold">Out of Stock</div>
           <div class="product-name">Xerjoff Opera</div>
           <div class="product-sub">Xerjoff · Eau de Parfum · 100ml · Unisex</div>
           <div class="product-footer">
             <span class="product-price">R470</span>
-            <button class="add-btn" onclick="addToCart('Xerjoff Opera — EDP 100ml','R470','dubai-unisex-xerjoff-opera.jpg')">+ Add to Order</button>
+            <button class="sold-btn" disabled>Out of Stock</button>
           </div>
         </div>
       </div>
@@ -1948,7 +1948,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()
 document.querySelectorAll('.product-card').forEach(function(card){var img=card.querySelector('img');if(!img)return;card.style.cursor='pointer';card.addEventListener('click',function(e){if(e.target.closest('.add-btn'))return;var name=(card.querySelector('.product-name')||{}).textContent||'';var price=(card.querySelector('.product-price')||{}).textContent||'';var sub=(card.querySelector('.product-sub')||{}).textContent||'';openModal(name,price,img.src,sub);});});
 </script>
 <script src="stock.js?v=6"></script>
-<script src="search-data.js?v=69"></script>
+<script src="search-data.js?v=70"></script>
 <script src="search-widget.js?v=7"></script>
 <script src="cart-persist.js?v=2"></script>
 </body>
