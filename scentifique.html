@@ -439,6 +439,16 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 32p
     </div>
 
     <div class="product-card">
+      <img src="scentifique-white-butterfly-tray.jpg" alt="Oval Tray with White Butterfly Diffuser" loading="lazy"/>
+      <div class="product-info">
+        <div class="badge badge-gold">New Arrival</div>
+        <div class="product-name">Oval Tray with White Butterfly Diffuser</div>
+        <div class="product-sub">A white rose-textured butterfly diffuser on an elegant oval tray — add your favourite fragrance oil from the collection for only R75.</div>
+        <div class="product-footer"><span class="product-price">R150</span><button class="add-btn" onclick="addToCart('Oval Tray with White Butterfly Diffuser — Scentifique','R150','scentifique-white-butterfly-tray.jpg')">+ Add to Order</button></div>
+      </div>
+    </div>
+
+    <div class="product-card">
       <img src="scentifique-rose-diffuser-coaster.jpg" alt="Rose Diffuser on Coaster" loading="lazy"/>
       <div class="product-info">
         <div class="badge badge-gold">Available</div>
@@ -941,7 +951,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()
 document.querySelectorAll('.product-card').forEach(function(card){var img=card.querySelector('img');if(!img)return;card.style.cursor='pointer';card.addEventListener('click',function(e){if(e.target.closest('.add-btn'))return;var name=(card.querySelector('.product-name')||{}).textContent||'';var price=(card.querySelector('.product-price')||{}).textContent||'';var sub=(card.querySelector('.product-sub')||{}).textContent||'';openModal(name,price,img.src,sub);});});
 </script>
 <script src="stock.js?v=6"></script>
-<script src="search-data.js?v=70"></script>
+<script src="search-data.js?v=71"></script>
 <script src="search-widget.js?v=7"></script>
 <script src="cart-persist.js?v=2"></script>
 <script>
