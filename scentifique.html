@@ -459,6 +459,17 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 32p
     </div>
 
     <div class="product-card">
+      <img src="scentifique-protea-diffusers.jpg" alt="Pink and White Protea Flower Diffusers on a White Oval Tray" loading="lazy"/>
+      <div class="product-info">
+        <div class="badge badge-gold">New Arrival</div>
+        <div class="product-name">Protea Flower Diffuser on White Oval Tray</div>
+        <div class="product-sub">A handcrafted protea flower diffuser on a white oval tray — choose pink or white. Add your favourite fragrance oil for only R75 extra.</div>
+        <div class="product-footer" style="margin-top:8px;flex-wrap:wrap;gap:6px;"><span class="product-price" style="font-size:13px;">Pink Protea</span><button class="add-btn" onclick="addToCart('Pink Protea Flower Diffuser on White Oval Tray — Scentifique','R200','scentifique-protea-diffusers.jpg')">R200 · Add</button></div>
+        <div class="product-footer" style="margin-top:8px;flex-wrap:wrap;gap:6px;"><span class="product-price" style="font-size:13px;">White Protea</span><button class="add-btn" onclick="addToCart('White Protea Flower Diffuser on White Oval Tray — Scentifique','R190','scentifique-protea-diffusers.jpg')">R190 · Add</button></div>
+      </div>
+    </div>
+
+    <div class="product-card">
       <img src="scentifique-rose-diffuser-coaster.jpg" alt="Rose Diffuser on Coaster" loading="lazy"/>
       <div class="product-info">
         <div class="badge badge-gold">Available</div>
@@ -554,8 +565,8 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 32p
         <div class="badge badge-gold">Available</div>
         <div class="product-name">Harmony Trio Decor Set</div>
         <div class="product-sub">Handcrafted decor trio — mini vase with two sculptural figurines on a ribbed tray. Choose your colour.</div>
-        <div class="product-footer" style="margin-top:8px;"><span class="product-price" style="font-size:13px;">Option 1 · Black &amp; White</span><button class="add-btn" onclick="addToCart('Harmony Trio Decor Set — Black &amp; White — Scentifique','R450','scentifique-harmony-trio.jpg')">R450 · Add</button></div>
-        <div class="product-footer" style="margin-top:8px;"><span class="product-price" style="font-size:13px;">Option 2 · White</span><button class="add-btn" onclick="addToCart('Harmony Trio Decor Set — White — Scentifique','R450','scentifique-harmony-trio.jpg')">R450 · Add</button></div>
+        <div class="product-footer" style="margin-top:8px;flex-wrap:wrap;gap:6px;"><span class="product-price" style="font-size:13px;">Option 1 · Black &amp; White</span><button class="add-btn" onclick="addToCart('Harmony Trio Decor Set — Black &amp; White — Scentifique','R450','scentifique-harmony-trio.jpg')">R450 · Add</button></div>
+        <div class="product-footer" style="margin-top:8px;flex-wrap:wrap;gap:6px;"><span class="product-price" style="font-size:13px;">Option 2 · White</span><button class="add-btn" onclick="addToCart('Harmony Trio Decor Set — White — Scentifique','R450','scentifique-harmony-trio.jpg')">R450 · Add</button></div>
       </div>
     </div>
 
@@ -962,7 +973,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()
 document.querySelectorAll('.product-card').forEach(function(card){var img=card.querySelector('img');if(!img)return;card.style.cursor='pointer';card.addEventListener('click',function(e){if(e.target.closest('.add-btn'))return;var name=(card.querySelector('.product-name')||{}).textContent||'';var price=(card.querySelector('.product-price')||{}).textContent||'';var sub=(card.querySelector('.product-sub')||{}).textContent||'';openModal(name,price,img.src,sub);});});
 </script>
 <script src="stock.js?v=6"></script>
-<script src="search-data.js?v=72"></script>
+<script src="search-data.js?v=73"></script>
 <script src="search-widget.js?v=7"></script>
 <script src="cart-persist.js?v=2"></script>
 <script>
