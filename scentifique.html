@@ -463,7 +463,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 32p
       <div class="product-info">
         <div class="badge badge-gold">New Arrival</div>
         <div class="product-name">Protea Flower Diffuser on White Oval Tray</div>
-        <div class="product-sub">A handcrafted protea flower diffuser on a white oval tray — choose pink or white. Add your favourite fragrance oil for only R75 extra.</div>
+        <div class="product-sub"><strong>Introducing our exclusive Protea Collection!</strong> Bring a touch of elegance and beauty into your home with our stunning handcrafted Protea Flower Diffusers — two beautiful designs, each displayed on a classic white oval tray. Add your favourite Scentifique Fragrance Oil for only R75 extra. Unique decorative pieces, perfect for your home or as a special gift.</div>
         <div class="product-footer" style="margin-top:8px;flex-wrap:wrap;gap:6px;"><span class="product-price" style="font-size:13px;">Pink Protea</span><button class="add-btn" onclick="addToCart('Pink Protea Flower Diffuser on White Oval Tray — Scentifique','R200','scentifique-protea-diffusers.jpg')">R200 · Add</button></div>
         <div class="product-footer" style="margin-top:8px;flex-wrap:wrap;gap:6px;"><span class="product-price" style="font-size:13px;">White Protea</span><button class="add-btn" onclick="addToCart('White Protea Flower Diffuser on White Oval Tray — Scentifique','R190','scentifique-protea-diffusers.jpg')">R190 · Add</button></div>
       </div>
@@ -973,7 +973,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()
 document.querySelectorAll('.product-card').forEach(function(card){var img=card.querySelector('img');if(!img)return;card.style.cursor='pointer';card.addEventListener('click',function(e){if(e.target.closest('.add-btn'))return;var name=(card.querySelector('.product-name')||{}).textContent||'';var price=(card.querySelector('.product-price')||{}).textContent||'';var sub=(card.querySelector('.product-sub')||{}).textContent||'';openModal(name,price,img.src,sub);});});
 </script>
 <script src="stock.js?v=6"></script>
-<script src="search-data.js?v=73"></script>
+<script src="search-data.js?v=74"></script>
 <script src="search-widget.js?v=7"></script>
 <script src="cart-persist.js?v=2"></script>
 <script>
