@@ -621,7 +621,15 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 32p
   <h2 class="section-title">Become a Scentifique Agent</h2>
   <p class="agent-intro">Love Scentifique? Sell it! As an agent you're not restricted to an area — you grow your own business with a trusted, handmade product. Agents are appointed on an exclusive basis, so every application is reviewed and approval isn't guaranteed.</p>
 
+  <figure style="margin:0 auto 24px;max-width:460px;text-align:center;">
+    <img src="scentifique-agent-appointment.jpg" alt="Scentifique Agent Appointment: what we look for, what we need from you, what happens once approved, and commission and conditions — earn up to 20% commission" loading="lazy" style="width:100%;border-radius:10px;display:block;cursor:zoom-in;" onclick="openLightbox(this.src,this.alt)"/>
+    <figcaption style="color:var(--muted);font-size:12px;margin-top:8px;">Tap the picture to make it bigger</figcaption>
+  </figure>
+
   <ul class="agent-points">
+    <li><strong>Commission</strong>Earn up to 20% commission.</li>
+    <li><strong>Getting started</strong>Once approved, you'll be emailed a contract to sign. Your first order is a diffuser and an oil, as your sample for sales and marketing.</li>
+    <li><strong>Courier</strong>Clients pay for their own courier or Pudo.</li>
     <li><strong>Minimum order</strong>Place an order of at least R500 every month.</li>
     <li><strong>Stay active</strong>Agents who don't reach the minimum or are inactive for 2 months are removed and must re-apply.</li>
     <li><strong>Marketing supplied</strong>All adverts and marketing material are supplied — just add your name and contact details.</li>
@@ -679,7 +687,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 32p
       <div><label for="af-surname">Surname *</label><input type="text" id="af-surname" autocomplete="family-name" required/></div>
       <div><label for="af-id">ID Number *</label><input type="text" id="af-id" inputmode="numeric" required/></div>
       <div><label for="af-tel">Telephone Number *</label><input type="tel" id="af-tel" autocomplete="tel" required/></div>
-      <div class="af-full"><label for="af-email">Email Address</label><input type="email" id="af-email" autocomplete="email"/></div>
+      <div class="af-full"><label for="af-email">Email Address *</label><input type="email" id="af-email" autocomplete="email" required/></div>
       <div class="af-full"><label for="af-address">Address *</label><textarea id="af-address" autocomplete="street-address" required></textarea></div>
       <div><label for="af-postal">Postal Code</label><input type="text" id="af-postal" inputmode="numeric" autocomplete="postal-code"/></div>
       <div><label for="af-province">Province *</label><select id="af-province" required><option value="">Choose…</option><option>Eastern Cape</option><option>Free State</option><option>Gauteng</option><option>KwaZulu-Natal</option><option>Limpopo</option><option>Mpumalanga</option><option>North West</option><option>Northern Cape</option><option>Western Cape</option><option>Outside South Africa</option></select></div>
@@ -693,6 +701,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:40px 32p
       <div><label>Do you have sales experience?</label><div class="af-yesno"><label><input type="radio" name="af-sales" value="Yes"/> Yes</label><label><input type="radio" name="af-sales" value="No"/> No</label></div></div>
       <div><label>Are you self-driven &amp; committed?</label><div class="af-yesno"><label><input type="radio" name="af-driven" value="Yes"/> Yes</label><label><input type="radio" name="af-driven" value="No"/> No</label></div></div>
       <div class="af-full"><label for="af-products">What other products do you sell?</label><textarea id="af-products"></textarea></div>
+      <div class="af-full"><label for="af-motivation">Why would you like to join Scentifique? *</label><textarea id="af-motivation" required placeholder="A short motivation"></textarea></div>
     </div>
 
     <div class="af-agree"><input type="checkbox" id="af-agree"/><label for="af-agree">I have read the Agent Agreement above, acknowledge it, and undertake to be bound by it if my application is approved.</label></div>
@@ -984,7 +993,7 @@ function submitAgentForm(e){
   function v(id){var el=document.getElementById(id);return el?el.value.trim():'';}
   function r(n){var el=document.querySelector('input[name="'+n+'"]:checked');return el?el.value:'—';}
   var err=document.getElementById('af-error');
-  var need=[['af-name','Full Name'],['af-surname','Surname'],['af-id','ID Number'],['af-tel','Telephone Number'],['af-address','Address'],['af-province','Province']];
+  var need=[['af-name','Full Name'],['af-surname','Surname'],['af-id','ID Number'],['af-tel','Telephone Number'],['af-address','Address'],['af-province','Province'],['af-email','Email Address'],['af-motivation','Motivation (why you would like to join)']];
   var missing=need.filter(function(f){return !v(f[0]);}).map(function(f){return f[1];});
   if(missing.length){err.textContent='Please fill in: '+missing.join(', ')+'.';err.style.display='block';return;}
   if(!document.getElementById('af-agree').checked){err.textContent='Please tick the box to confirm you have read the Agent Agreement.';err.style.display='block';return;}
@@ -1005,7 +1014,8 @@ function submitAgentForm(e){
     'Type of business: '+(v('af-biztype')||'—')+'\n'+
     'Sales experience? '+r('af-sales')+'\n'+
     'Self-driven & committed? '+r('af-driven')+'\n'+
-    'Other products I sell: '+(v('af-products')||'—')+'\n\n'+
+    'Other products I sell: '+(v('af-products')||'—')+'\n'+
+    'Why I would like to join: '+v('af-motivation').replace(/\n+/g,' ')+'\n\n'+
     '✅ I have read the Scentifique Agent Agreement, acknowledge it, and undertake to be bound by it.\n'+
     'Date: '+new Date().toLocaleDateString('en-ZA',{day:'numeric',month:'long',year:'numeric'})+'\n\n'+
     'I will send a copy of my ID in this chat.';
